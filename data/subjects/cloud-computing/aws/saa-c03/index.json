@@ -1,12 +1,12 @@
 {
   "examCode": "AWS-SAA-C03",
   "examName": "AWS Certified Solutions Architect - Associate",
-  "lastUpdated": "2026-12-23T13:09:16.402Z",
+  "lastUpdated": "2026-12-24T13:17:50.780Z",
   "totalQuestions": 497,
   "source": {
     "repository": "External AWS SAA-C03 Question Bank",
     "sourceType": "curated-exam-questions",
-    "lastSync": "2026-12-23T13:09:16.402Z",
+    "lastSync": "2026-12-24T13:17:50.780Z",
     "totalLines": 6207
   },
   "cdn": {
@@ -18,6 +18,6 @@
     "questionsWithOptions": 464,
     "questionsWithAnswers": 1,
     "sourceFileSize": 603133,
-    "processingDate": "2026-12-23T13:09:16.402Z"
+    "processingDate": "2026-12-24T13:17:50.781Z"
   }
 }
